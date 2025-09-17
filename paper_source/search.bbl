@@ -1,0 +1,96 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{agrawal2009generating}
+Agrawal, R., Halverson, A., Kenthapadi, K., Mishra, N., Tsaparas, P.: Generating labels from clicks. In: Proceedings of the Second ACM International Conference on Web Search and Data Mining. pp. 172--181 (2009)
+
+\bibitem{arik2021tabnet}
+Arik, S.{\"O}., Pfister, T.: Tabnet: Attentive interpretable tabular learning. In: Proceedings of the AAAI conference on artificial intelligence. vol.~35, pp. 6679--6687 (2021)
+
+\bibitem{bi2019leverage}
+Bi, K., Teo, C.H., Dattatreya, Y., Mohan, V., Croft, W.B.: Leverage implicit feedback for context-aware product search. arXiv preprint arXiv:1909.02065  (2019)
+
+\bibitem{burges2010from}
+Burges, C.J.: From ranknet to lambdarank to lambdamart: An overview. Tech. Rep. MSR-TR-2010-82 (June 2010), \url{https://www.microsoft.com/en-us/research/publication/from-ranknet-to-lambdarank-to-lambdamart-an-overview/}
+
+\bibitem{pmlr-v14-chapelle11a}
+Chapelle, O., Chang, Y.: Yahoo! learning to rank challenge overview. In: Chapelle, O., Chang, Y., Liu, T.Y. (eds.) Proceedings of the Learning to Rank Challenge. Proceedings of Machine Learning Research, vol.~14, pp. 1--24. PMLR, Haifa, Israel (25 Jun 2011), \url{https://proceedings.mlr.press/v14/chapelle11a.html}
+
+\bibitem{chen2016xgboost}
+Chen, T., Guestrin, C.: Xgboost: A scalable tree boosting system. In: Proceedings of the 22nd acm sigkdd international conference on knowledge discovery and data mining. pp. 785--794 (2016)
+
+\bibitem{frolov2017tensor}
+Frolov, E., Oseledets, I.: Tensor methods and recommender systems. Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery  \textbf{7}(3),  e1201 (2017)
+
+\bibitem{gorishniy2021revisiting}
+Gorishniy, Y., Rubachev, I., Khrulkov, V., Babenko, A.: Revisiting deep learning models for tabular data. Advances in Neural Information Processing Systems  \textbf{34},  18932--18943 (2021)
+
+\bibitem{ijcai2017p239}
+Guo, H., TANG, R., Ye, Y., Li, Z., He, X.: Deepfm: A factorization-machine based neural network for ctr prediction. In: Proceedings of the Twenty-Sixth International Joint Conference on Artificial Intelligence, {IJCAI-17}. pp. 1725--1731 (2017). \doi{10.24963/ijcai.2017/239}, \url{https://doi.org/10.24963/ijcai.2017/239}
+
+\bibitem{he2022metabalance}
+He, Y., Feng, X., Cheng, C., Ji, G., Guo, Y., Caverlee, J.: Metabalance: improving multi-task recommendations via adapting gradient magnitudes of auxiliary tasks. In: Proceedings of the ACM Web Conference 2022. pp. 2205--2215 (2022)
+
+\bibitem{jiao2020tinybertdistillingbertnatural}
+Jiao, X., Yin, Y., Shang, L., Jiang, X., Chen, X., Li, L., Wang, F., Liu, Q.: Tinybert: Distilling bert for natural language understanding (2020), \url{https://arxiv.org/abs/1909.10351}
+
+\bibitem{jiao2020tinybert}
+Jiao, X., Yin, Y., Shang, L., Jiang, X., Chen, X., Li, L., Wang, F., Liu, Q.: Tinybert: Distilling bert for natural language understanding. In: Findings of the Association for Computational Linguistics: EMNLP 2020. pp. 4163--4174 (2020)
+
+\bibitem{ke2017lightgbm}
+Ke, G., Meng, Q., Finely, T., Wang, T., Chen, W., Ma, W., Ye, Q., Liu, T.Y.: Lightgbm: A highly efficient gradient boosting decision tree. In: Advances in Neural Information Processing Systems 30 (NIP 2017) (December 2017), \url{https://www.microsoft.com/en-us/research/publication/lightgbm-a-highly-efficient-gradient-boosting-decision-tree/}
+
+\bibitem{10.1145/2983323.2983867}
+Khabsa, M., Crook, A., Awadallah, A.H., Zitouni, I., Anastasakos, T., Williams, K.: Learning to account for good abandonment in search success metrics. In: Proceedings of the 25th ACM International on Conference on Information and Knowledge Management. p. 1893–1896. CIKM '16, Association for Computing Machinery, New York, NY, USA (2016). \doi{10.1145/2983323.2983867}, \url{https://doi.org/10.1145/2983323.2983867}
+
+\bibitem{10.1145/2556195.2556220}
+Kim, Y., Hassan, A., White, R.W., Zitouni, I.: Modeling dwell time to predict click-level satisfaction. In: Proceedings of the 7th ACM International Conference on Web Search and Data Mining. p. 193–202. WSDM '14, Association for Computing Machinery, New York, NY, USA (2014). \doi{10.1145/2556195.2556220}, \url{https://doi.org/10.1145/2556195.2556220}
+
+\bibitem{li2023towards}
+Li, Z., Zhang, X., Zhang, Y., Long, D., Xie, P., Zhang, M.: Towards general text embeddings with multi-stage contrastive learning. arXiv preprint arXiv:2308.03281  (2023)
+
+\bibitem{liu2022multi}
+Liu, J., Li, X., An, B., Xia, Z., Wang, X.: Multi-faceted hierarchical multi-task learning for recommender systems. In: Proceedings of the 31st ACM International Conference on Information \& Knowledge Management. pp. 3332--3341 (2022)
+
+\bibitem{INR-016}
+Liu, T.Y.: Learning to rank for information retrieval. Foundations and Trends® in Information Retrieval  \textbf{3}(3),  225--331 (2009). \doi{10.1561/1500000016}, \url{http://dx.doi.org/10.1561/1500000016}
+
+\bibitem{ma2018modeling}
+Ma, J., Zhao, Z., Yi, X., Chen, J., Hong, L., Chi, E.H.: Modeling task relationships in multi-task learning with multi-gate mixture-of-experts. In: Proceedings of the 24th ACM SIGKDD international conference on knowledge discovery \& data mining. pp. 1930--1939 (2018)
+
+\bibitem{naumov2019deep}
+Naumov, M., Mudigere, D., Shi, H.J.M., Huang, J., Sundaraman, N., Park, J., Wang, X., Gupta, U., Wu, C.J., Azzolini, A.G., et~al.: Deep learning recommendation model for personalization and recommendation systems. arXiv preprint arXiv:1906.00091  (2019)
+
+\bibitem{ning2015comprehensive}
+Ning, X., Desrosiers, C., Karypis, G.: A comprehensive survey of neighborhood-based recommendation methods. Recommender systems handbook pp. 37--76 (2015)
+
+\bibitem{qin2020matching}
+Qin, Z., Li, Z., Bendersky, M., Metzler, D.: Matching cross network for learning to rank in personal search. In: Proceedings of The Web Conference 2020. pp. 2835--2841 (2020)
+
+\bibitem{wang2017deep}
+Wang, R., Fu, B., Fu, G., Wang, M.: Deep \& cross network for ad click predictions. In: Proceedings of the ADKDD'17, pp.~1--7 (2017)
+
+\bibitem{wang2021dcn}
+Wang, R., Shivanna, R., Cheng, D., Jain, S., Lin, D., Hong, L., Chi, E.: Dcn v2: Improved deep \& cross network and practical lessons for web-scale learning to rank systems. In: Proceedings of the web conference 2021. pp. 1785--1797 (2021)
+
+\bibitem{wang2023multi}
+Wang, Y., Lam, H.T., Wong, Y., Liu, Z., Zhao, X., Wang, Y., Chen, B., Guo, H., Tang, R.: Multi-task deep recommender systems: A survey. arXiv preprint arXiv:2302.03525  (2023)
+
+\bibitem{Wu_2022}
+Wu, X., Magnani, A., Chaidaroon, S., Puthenputhussery, A., Liao, C., Fang, Y.: A multi-task learning framework for product ranking with bert. In: Proceedings of the ACM Web Conference 2022. p. 493–501. WWW ’22, ACM (Apr 2022). \doi{10.1145/3485447.3511977}, \url{http://dx.doi.org/10.1145/3485447.3511977}
+
+\bibitem{xiang2010context}
+Xiang, B., Jiang, D., Pei, J., Sun, X., Chen, E., Li, H.: Context-aware ranking in web search. In: Proceedings of the 33rd international ACM SIGIR conference on Research and development in information retrieval. pp. 451--458 (2010)
+
+\bibitem{yang2023adatask}
+Yang, E., Pan, J., Wang, X., Yu, H., Shen, L., Chen, X., Xiao, L., Jiang, J., Guo, G.: Adatask: A task-aware adaptive learning rate approach to multi-task learning. In: Proceedings of the AAAI conference on artificial intelligence. vol.~37, pp. 10745--10753 (2023)
+
+\bibitem{yao2021learning}
+Yao, S., Tan, J., Chen, X., Yang, K., Xiao, R., Deng, H., Wan, X.: Learning a product relevance model from click-through data in e-commerce. In: Proceedings of the Web Conference 2021. pp. 2890--2899 (2021)
+
+\bibitem{10.1145/3219819.3219823}
+Zhou, G., Zhu, X., Song, C., Fan, Y., Zhu, H., Ma, X., Yan, Y., Jin, J., Li, H., Gai, K.: Deep interest network for click-through rate prediction. In: Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery \& Data Mining. p. 1059–1068 (2018). \doi{10.1145/3219819.3219823}
+
+\end{thebibliography}
